@@ -110,6 +110,36 @@ Worked on enterprise telecom applications and workflow management platforms.
 
 ## 🏗️ Enterprise Projects
 
+### 1. Siteforge – Telecom Workflow Management
+
+A telecom process and workflow management platform supporting project milestones, task dependencies, documentation, inventory, reporting, and operational visibility.
+
+**Major Features & Contributions:**
+
+- Java 8 and Spring Boot monolithic application development.
+- Reusable Angular 12 components.
+- RESTful API development and integration.
+- MySQL query and indexing optimization.
+- Workflow and reporting functionality.
+
+**Technology Stack:** Java 8, Spring Boot, Angular 12, MySQL, Hibernate, REST APIs.
+
+---
+### 2. Custom Field Management System
+
+A centralized platform enabling dynamic creation and management of configurable fields across multiple application modules and projects.
+
+**Major Features & Contributions:**
+
+- Dynamic field creation without code changes.
+- Reusable and configurable field architecture.
+- Advanced filtering and searching.
+- Field-level authorization.
+- Secure role-based access control.
+- Microservices-based implementation.
+
+**Technology Stack:** Java 17, Spring Boot, Angular 14, MySQL, Spring Security, JWT.
+
 ### 1. NDPd – Telecom Network Management Platform
 
 An OSS-based Telecom Network Management platform designed to streamline the end-to-end network deployment lifecycle.
@@ -126,36 +156,6 @@ An OSS-based Telecom Network Management platform designed to streamline the end-
 
 **Technology Stack:** Java 17, Spring Boot, Angular 21, MySQL, Microservices, REST APIs.
 
-### 2. Custom Field Management System
-
-A centralized platform enabling dynamic creation and management of configurable fields across multiple application modules and projects.
-
-**Major Features & Contributions:**
-
-- Dynamic field creation without code changes.
-- Reusable and configurable field architecture.
-- Advanced filtering and searching.
-- Field-level authorization.
-- Secure role-based access control.
-- Microservices-based implementation.
-
-**Technology Stack:** Java 17, Spring Boot, Angular 14, MySQL, Spring Security, JWT.
-
-### 3. Siteforge – Telecom Workflow Management
-
-A telecom process and workflow management platform supporting project milestones, task dependencies, documentation, inventory, reporting, and operational visibility.
-
-**Major Features & Contributions:**
-
-- Java 8 and Spring Boot monolithic application development.
-- Reusable Angular 12 components.
-- RESTful API development and integration.
-- MySQL query and indexing optimization.
-- Workflow and reporting functionality.
-
-**Technology Stack:** Java 8, Spring Boot, Angular 12, MySQL, Hibernate, REST APIs.
-
----
 
 ## 🤖 Featured Personal Project – Mirza's-AI
 
